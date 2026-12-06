@@ -1,63 +1,65 @@
 <h1 align="center">Hi, I'm Sheldon Dias</h1>
-
-<h3 align="center">
-Software Engineering | AI | Robotics | Industrial Automation
-</h3>
+<h3 align="center">Software Engineering | Artificial Intelligence | Robotics & Automation</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sheldondias73/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-  <img src="https://img.shields.io/badge/University%20of%20Guelph-Software%20Engineering-C20430?style=for-the-badge" alt="University of Guelph"/>
+  <img src="https://img.shields.io/badge/Co--op-Winter%202027-27865B?style=for-the-badge" alt="Winter 2027 co-op"/>
 </p>
-
----
 
 ## About Me
 
-I'm a Software Engineering (Co-op) student at the University of
-Guelph, pursuing an Honours Bachelor of Computing with an Area
-of Emphasis in Artificial Intelligence.
+I'm a Software Engineering (Co-op) student at the University of Guelph pursuing a Bachelor of Computing (Honours) with an Area of Emphasis in Artificial Intelligence.
 
-My background combines electromechanical engineering studies
-with over two years of professional automotive manufacturing
-experience involving industrial robotics, automated production
-systems and manufacturing technologies.
-
-I'm particularly interested in the intersection of software,
-artificial intelligence, robotics and physical engineering systems.
+My background combines software development, electromechanical engineering studies and over two years of automotive manufacturing experience involving industrial robotics and automated production systems. I'm interested in building reliable software that connects data, intelligent systems and real-world engineering applications.
 
 - Dean's Honours List — Fall 2025 and Winter 2026
 - Head Delegate — University of Guelph, CUSEC 2027
-- Currently seeking a four-month Winter 2027 co-op
-- Based in Ontario, Canada
+- Seeking a four-month co-op (January–April 2027)
+- Ontario, Canada
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [IMDb Sentiment Classification](https://github.com/DocHolliday73/transformer-text-classification) | TF-IDF and logistic regression baseline for binary sentiment classification; transformer evaluation planned. | Python, scikit-learn, NLP, Jupyter |
+| [Data Structures & Algorithms in C](https://github.com/DocHolliday73/data-structures-c) | Independent C11 practice library; v0.1.0 implements a singly linked list with functional and sanitizer tests. | C, Make, ASan, UBSan |
+| [Canadian Federal Election Analysis](https://github.com/DocHolliday73/canadian-election-analysis) | Team project case study covering representation, electoral competitiveness and regional demographics. My role was QA / Testability Lead. | Python, Pandas, NumPy, Matplotlib |
+| [Automotive Diagnostics](https://github.com/DocHolliday73/automotive-diagnostics) | Personal technical portfolio documenting computerized diagnostics, electrical troubleshooting and repairs on a BMW E39. | INPA, OBD-II, electrical diagnostics |
+| [Focus Buddy](https://github.com/DocHolliday73/focus-buddy) | Python productivity CLI with timed focus sessions, task logging and automated tests. | Python, unittest, file I/O |
+
+### IMDb Baseline Results
+
+Evaluated on 25,000 independent test reviews after training on 25,000 reviews.
+
+| Accuracy | Precision | Recall | F1 Score |
+|---:|---:|---:|---:|
+| 89.47% | 89.14% | 89.89% | 89.51% |
+
+[Model configuration, confusion matrix and methodology](https://github.com/DocHolliday73/transformer-text-classification)
 
 ## Technical Skills
 
-### Programming Languages
+### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square)
 
-### Artificial Intelligence & Data Analysis
+### AI & Data Analysis
 
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square)
+Python, scikit-learn, Pandas, NumPy, Matplotlib, Jupyter, Hugging Face Datasets, natural language processing, TF-IDF, logistic regression, model evaluation and data visualization.
 
-- Natural Language Processing (NLP)
-- Machine Learning and Classification
-- TF-IDF Feature Extraction
-- Logistic Regression
-- Model Evaluation and Data Visualization
+### Software Engineering
 
-### Software Engineering & Development Tools
+Object-oriented programming, data structures and algorithms, Java Swing, software testing and debugging, requirements engineering, software reverse engineering, technical documentation and Agile development.
+
+### Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -65,87 +67,33 @@ artificial intelligence, robotics and physical engineering systems.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-- Object-Oriented Programming
-- Data Structures and Algorithms
-- Software Testing and Debugging
-- Requirements Engineering
-- Software Reverse Engineering
-- Technical Documentation
-- Agile Development
+Make, compiler sanitizers, Visual Studio Code, Figma and Wireshark.
 
-### Robotics & Electromechanical Engineering
+### Robotics, Electromechanical Systems & IT
 
-- Allen-Bradley and Siemens PLC coursework
-- Ladder Logic and HMI Systems
-- Yaskawa and Kawasaki Industrial Robotics
-- Microcontrollers, Sensors and Electronics
-- SolidWorks and AutoCAD
-- Industrial Automation and Manufacturing Systems
+Industrial robotics, PLC and ladder logic coursework, sensors and electronics, SolidWorks, AutoCAD, manufacturing systems, Windows/macOS/Linux, computer hardware and network troubleshooting.
 
-### IT & Technical Support
+## Additional Academic Projects
 
-- Windows, macOS and Linux
-- Computer Hardware Assembly and Upgrades
-- Networking and Wireshark
-- Hardware and Software Troubleshooting
+- **DayPlanner** — Java Swing activity scheduling, object-oriented design, keyword indexing and file persistence.
+- **TeamBoard** — Java noticeboard and availability polls, interfaces, collections and custom exceptions.
+- **Harvest Hands UI/UX Design** — Requirements, workflow modeling, Figma prototyping and usability evaluation.
+- **Meridian Software Archaeology** — Legacy software comprehension and reverse engineering.
+- **Mechanical Design** — Collaborative SolidWorks coursework involving gears and power transmission assemblies.
 
----
+Academic and team projects are subject to course and contributor sharing permissions.
 
-## Featured Projects
+## Currently Learning & Building
 
-### IMDb Sentiment Classification
-
-A machine learning project for binary sentiment classification
-of IMDb movie reviews.
-
-| Metric | Result |
-|--------|--------|
-| Accuracy | 89.47% |
-| Precision | 89.14% |
-| Recall | 89.89% |
-| F1 Score | 89.51% |
-
-- 25,000 training samples
-- 25,000 independent test samples
-- TF-IDF and Logistic Regression baseline
-
-[View Repository](https://github.com/DocHolliday73/transformer-text-classification)
-
----
-
-## Other Technical Projects
-
-- **Harvest Hands UI/UX Design** — User requirements,
-  workflow modeling, Figma prototyping and usability evaluation.
-
-- **Meridian Software Archaeology** — Legacy software
-  comprehension and reverse engineering.
-
-- **DayPlanner** — Java application demonstrating
-  object-oriented programming and unit testing.
-
-- **TeamBoard** — Java-based team notice management
-  and search application.
-
-- **Automotive Diagnostics** — Independent mechanical
-  and electrical diagnosis and repair of a 2003 BMW E39 530i.
-
-- **Mechanical Design** — Collaborative SolidWorks
-  coursework involving gears and power transmission assemblies.
-
----
-
-## Currently Learning & Exploring
-
-- Transformer-based Natural Language Processing
-- Artificial Intelligence Applications
-- Embedded Systems
-- Robotics Software Engineering
-- Intelligent Industrial Automation
+- Transformer-based natural language processing and model comparison
+- Expanding the C data structures library with additional modules
+- Embedded systems, robotics software and intelligent industrial automation
+- Automated testing and reproducible development workflows
 
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/sheldondias73/)
 
-Open to co-op opportunities, technical collaborations and
-professional networking.
+Open to software engineering, AI/ML, data analytics, QA/testing, IT and automation co-op opportunities for January–April 2027.
+
+Project documentation includes attribution and AI-assistance disclosures where applicable.
