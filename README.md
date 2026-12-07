@@ -1,99 +1,284 @@
-<h1 align="center">Hi, I'm Sheldon Dias</h1>
-<h3 align="center">Software Engineering | Artificial Intelligence | Robotics & Automation</h3>
+# Sheldon Dias — Software Engineering Portfolio
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sheldondias73/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <img src="https://img.shields.io/badge/Co--op-Winter%202027-27865B?style=for-the-badge" alt="Winter 2027 co-op"/>
-</p>
+![Portfolio Preview](public/social-preview.png)
 
-## About Me
+A personal software engineering portfolio showcasing
+artificial intelligence, software development, data
+analytics, engineering experience and interactive
+technical demonstrations.
 
-I'm a Software Engineering (Co-op) student at the University of Guelph pursuing a Bachelor of Computing (Honours) with an Area of Emphasis in Artificial Intelligence.
+The website combines a motorsport-inspired visual
+identity with a modular React and TypeScript
+architecture.
 
-My background combines software development, electromechanical engineering studies and over two years of automotive manufacturing experience involving industrial robotics and automated production systems. I'm interested in building reliable software that connects data, intelligent systems and real-world engineering applications.
+**Live Website:** https://docholliday73.github.io/
 
-- Dean's Honours List — Fall 2025 and Winter 2026
-- Head Delegate — University of Guelph, CUSEC 2027
-- Seeking a four-month co-op (January–April 2027)
-- Ontario, Canada
+## Features
+
+- Responsive portfolio website
+- Professional experience and academic background
+- Five detailed project case studies
+- Four interactive software demonstrations
+- Project category filtering
+- Direct project and demonstration URLs
+- Scroll-aware navigation
+- Dynamic page progress indicator
+- Accessible modal dialogs
+- Reduced-motion support
+- Lazy-loaded application components
+- Browser-based machine learning inference
+- Automated software testing
 
 ## Featured Projects
 
-| Project | Description | Technologies |
+| Project | Technologies | Interactive Demo |
 |---|---|---|
-| [IMDb Sentiment Classification](https://github.com/DocHolliday73/transformer-text-classification) | TF-IDF and logistic regression baseline for binary sentiment classification; transformer evaluation planned. | Python, scikit-learn, NLP, Jupyter |
-| [Data Structures & Algorithms in C](https://github.com/DocHolliday73/data-structures-c) | Independent C11 practice library; v0.1.0 implements a singly linked list with functional and sanitizer tests. | C, Make, ASan, UBSan |
-| [Canadian Federal Election Analysis](https://github.com/DocHolliday73/canadian-election-analysis) | Team project case study covering representation, electoral competitiveness and regional demographics. My role was QA / Testability Lead. | Python, Pandas, NumPy, Matplotlib |
-| [Automotive Diagnostics](https://github.com/DocHolliday73/automotive-diagnostics) | Personal technical portfolio documenting computerized diagnostics, electrical troubleshooting and repairs on a BMW E39. | INPA, OBD-II, electrical diagnostics |
-| [Focus Buddy](https://github.com/DocHolliday73/focus-buddy) | Python productivity CLI with timed focus sessions, task logging and automated tests. | Python, unittest, file I/O |
+| IMDb Sentiment Classification | Python, Scikit-learn, TypeScript, NLP | Yes |
+| Data Structures & Algorithms in C | C, TypeScript, Algorithms | Yes |
+| Canadian Federal Election Analysis | Python, Pandas, Matplotlib | No |
+| Automotive Diagnostics | React, TypeScript, SVG, Diagnostics | Yes |
+| Focus Buddy | Python, React, TypeScript | Yes |
 
-### IMDb Baseline Results
+## Interactive Demonstrations
 
-Evaluated on 25,000 independent test reviews after training on 25,000 reviews.
+### IMDb Sentiment Classification
 
-| Accuracy | Precision | Recall | F1 Score |
-|---:|---:|---:|---:|
-| 89.47% | 89.14% | 89.89% | 89.51% |
+Browser-based inference using a trained TF-IDF
+and Logistic Regression model.
 
-[Model configuration, confusion matrix and methodology](https://github.com/DocHolliday73/transformer-text-classification)
+The original Python model parameters are exported
+to JSON and evaluated using an independently
+implemented TypeScript inference engine.
 
-## Technical Skills
+Reference predictions generated using Scikit-learn
+are used to verify numerical agreement.
 
-### Languages
+### Linked-List Visualizer
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square)
+An interactive implementation of a singly linked
+list using immutable TypeScript data structures.
 
-### AI & Data Analysis
+Supported operations include insertion, removal,
+searching and traversal.
 
-Python, scikit-learn, Pandas, NumPy, Matplotlib, Jupyter, Hugging Face Datasets, natural language processing, TF-IDF, logistic regression, model evaluation and data visualization.
+### Focus Buddy
 
-### Software Engineering
+A browser-based productivity application inspired
+by the original Python command-line project.
 
-Object-oriented programming, data structures and algorithms, Java Swing, software testing and debugging, requirements engineering, software reverse engineering, technical documentation and Agile development.
+Features include configurable focus sessions,
+pause and resume functionality, session history
+and browser-based persistent storage.
 
-### Development Tools
+### Vehicle Instrumentation Simulator
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+An educational simulation featuring SVG
+instrumentation, simplified vehicle dynamics,
+manual gear selection and diagnostic fault
+scenarios.
 
-Make, compiler sanitizers, Visual Studio Code, Figma and Wireshark.
+The simulator does not connect to a real vehicle
+and is not intended for actual diagnostic use.
 
-### Robotics, Electromechanical Systems & IT
+## Technology Stack
 
-Industrial robotics, PLC and ladder logic coursework, sensors and electronics, SolidWorks, AutoCAD, manufacturing systems, Windows/macOS/Linux, computer hardware and network troubleshooting.
+### Frontend
 
-## Additional Academic Projects
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- HTML5
+- CSS3
+- SVG
 
-- **DayPlanner** — Java Swing activity scheduling, object-oriented design, keyword indexing and file persistence.
-- **TeamBoard** — Java noticeboard and availability polls, interfaces, collections and custom exceptions.
-- **Harvest Hands UI/UX Design** — Requirements, workflow modeling, Figma prototyping and usability evaluation.
-- **Meridian Software Archaeology** — Legacy software comprehension and reverse engineering.
-- **Mechanical Design** — Collaborative SolidWorks coursework involving gears and power transmission assemblies.
+### Development and Testing
 
-Academic and team projects are subject to course and contributor sharing permissions.
+- ESLint
+- TypeScript Compiler
+- Node.js Test Runner
+- Git
+- GitHub
 
-## Currently Learning & Building
+### Browser APIs
 
-- Transformer-based natural language processing and model comparison
-- Expanding the C data structures library with additional modules
-- Embedded systems, robotics software and intelligent industrial automation
-- Automated testing and reproducible development workflows
+- IntersectionObserver
+- ResizeObserver
+- Local Storage
+- Fetch API
+- Native HTML Dialog API
 
-## Connect With Me
+## Project Structure
 
-[LinkedIn](https://www.linkedin.com/in/sheldondias73/)
+```text
+portfolio-website/
+├── public/
+│   ├── models/
+│   ├── brand.svg
+│   ├── social-preview.png
+│   ├── robots.txt
+│   └── sitemap.xml
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── demos/
+│   ├── hooks/
+│   ├── lib/
+│   ├── sections/
+│   ├── types/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── tests/
+├── index.html
+├── package.json
+├── tsconfig.test.json
+├── vite.config.ts
+└── README.md
+```
 
-Open to software engineering, AI/ML, data analytics, QA/testing, IT and automation co-op opportunities for January–April 2027.
+## Architecture
 
-Project documentation includes attribution and AI-assistance disclosures where applicable.
+The application separates presentation components,
+project data, reusable hooks and application logic.
+
+Interactive demonstrations use independent logic
+modules that can be tested without rendering their
+React interfaces.
+
+Demonstration components are loaded on demand to
+reduce the initial JavaScript bundle size.
+
+The sentiment model is downloaded only when
+inference is requested.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js compatible with the installed Vite version
+- npm
+- Git
+
+### Installation
+
+```bash
+git clone https://github.com/DocHolliday73/docholliday73.github.io.git
+cd docholliday73.github.io
+npm ci
+```
+
+### Development Server
+
+```bash
+npm run dev
+```
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Production Preview
+
+```bash
+npm run preview
+```
+
+## Automated Testing
+
+Run the automated test suite:
+
+```bash
+npm test
+```
+
+| Module | Tests |
+|---|---:|
+| Linked List | 11 |
+| Focus Buddy | 7 |
+| Sentiment Classification | 7 |
+| Vehicle Simulator | 14 |
+| Total | 39 |
+
+The sentiment classifier also verifies ten
+reference predictions from the original Python
+model within a numerical tolerance of 1e-6.
+
+The automated tests primarily cover application
+logic. Browser interaction and responsive layouts
+are also checked manually.
+
+## Quality Assurance
+
+Run the complete verification pipeline:
+
+```bash
+npm run check
+```
+
+This performs:
+
+1. ESLint verification
+2. TypeScript compilation for testing
+3. Automated application tests
+4. Production compilation and bundling
+
+## Performance
+
+The application uses dynamic imports to separate
+interactive demonstrations from the main website
+bundle.
+
+At the initial code-splitting milestone:
+
+| Metric | Before | After |
+|---|---:|---:|
+| Main JavaScript bundle | 347.34 KB | 309.03 KB |
+| Gzipped main bundle | 103.83 KB | 94.38 KB |
+
+These measurements represent production build
+output at that development milestone and may
+change as the website evolves.
+
+## Design Philosophy
+
+The website combines professional software
+engineering presentation with an original
+motorsport-inspired visual identity.
+
+Its design emphasizes:
+
+- Clear presentation
+- Technical depth
+- Consistent visual branding
+- Responsive interfaces
+- Accessibility
+- Interactive learning
+
+## Development Acknowledgement
+
+This portfolio was developed as a personal
+software engineering project with AI-assisted
+development, including assistance with
+architecture, implementation, debugging and
+testing.
+
+Individual case studies identify their respective
+project context and contributions.
+
+## Author
+
+**Sheldon Dias**
+
+Software Engineering Co-op Student
+
+University of Guelph
+
+Area of Emphasis: Artificial Intelligence
+
+- GitHub: https://github.com/DocHolliday73
+- LinkedIn: https://www.linkedin.com/in/sheldondias73/
+- Portfolio: https://docholliday73.github.io/
