@@ -5,6 +5,9 @@
   <a href="https://www.linkedin.com/in/sheldondias73/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
+  <a href="https://docholliday73.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-B91C1C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
   <img src="https://img.shields.io/badge/Co--op-Winter%202027-27865B?style=for-the-badge" alt="Winter 2027 co-op"/>
 </p>
 
@@ -18,6 +21,19 @@ My background combines software development, electromechanical engineering studi
 - Head Delegate — University of Guelph, CUSEC 2027
 - Seeking a four-month co-op (January–April 2027)
 - Ontario, Canada
+
+## Personal Portfolio
+
+Explore my software engineering portfolio, including
+detailed project case studies, professional experience
+and interactive software demonstrations.
+
+**[Visit My Portfolio](https://docholliday73.github.io/)**
+
+- [IMDb Sentiment Classifier](https://docholliday73.github.io/#project/imdb/demo)
+- [Linked-List Visualizer](https://docholliday73.github.io/#project/data-structures/demo)
+- [Focus Buddy](https://docholliday73.github.io/#project/focus-buddy/demo)
+- [Vehicle Instrumentation Simulator](https://docholliday73.github.io/#project/automotive/demo)
 
 ## Featured Projects
 
