@@ -44,7 +44,6 @@ and interactive software demonstrations.
 | [Canadian Federal Election Analysis](https://github.com/DocHolliday73/canadian-election-analysis) | Team project case study covering representation, electoral competitiveness and regional demographics. My role was QA / Testability Lead. | Python, Pandas, NumPy, Matplotlib |
 | [Automotive Diagnostics](https://github.com/DocHolliday73/automotive-diagnostics) | Personal technical portfolio documenting computerized diagnostics, electrical troubleshooting and repairs on a BMW E39. | INPA, OBD-II, electrical diagnostics |
 | [Focus Buddy](https://github.com/DocHolliday73/focus-buddy) | Python productivity CLI with timed focus sessions, task logging and automated tests. | Python, unittest, file I/O |
-
 | [Interactive Software Engineering Portfolio](https://github.com/DocHolliday73/docholliday73.github.io) | Responsive portfolio featuring interactive software demonstrations, browser-based ML inference, automated testing, lazy loading and CI/CD deployment. | React, TypeScript, Tailwind CSS, Vite, GitHub Actions |
 
 ### IMDb Baseline Results
@@ -97,6 +96,7 @@ Object-oriented programming, data structures and algorithms, Java Swing, softwar
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 Make, compiler sanitizers, Visual Studio Code, Visual Studio, Figma, Wireshark, ESLint, npm, automated testing and CI/CD workflows.
+
 ### Robotics, Electromechanical Systems & IT
 
 Industrial robotics, PLC and ladder logic coursework, sensors and electronics, SolidWorks, AutoCAD, manufacturing systems, Windows/macOS/Linux, computer hardware and network troubleshooting.
