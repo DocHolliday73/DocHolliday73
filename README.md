@@ -89,6 +89,21 @@ Make, compiler sanitizers, Visual Studio Code, Figma and Wireshark.
 
 Industrial robotics, PLC and ladder logic coursework, sensors and electronics, SolidWorks, AutoCAD, manufacturing systems, Windows/macOS/Linux, computer hardware and network troubleshooting.
 
+## Computer Hardware & IT Support
+
+Alongside software engineering and industrial automation,
+I have hands-on experience in computer hardware,
+operating systems and technical troubleshooting.
+
+- Desktop and laptop assembly and disassembly
+- RAM, SSD and HDD upgrades
+- Hardware installation, diagnostics and component replacement
+- Windows and Linux installation and configuration
+- Router, Wi-Fi and Ethernet troubleshooting
+- Network printers and peripheral configuration
+- Microsoft Office and Android/iOS device support
+- Systematic fault isolation and technical problem-solving
+
 ## Additional Academic Projects
 
 - **DayPlanner** — Java Swing activity scheduling, object-oriented design, keyword indexing and file persistence.
